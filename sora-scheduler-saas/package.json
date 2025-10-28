@@ -1,0 +1,58 @@
+{
+  "name": "sora-scheduler-saas",
+  "version": "1.0.0",
+  "description": "MicroSaaS for scheduling AI video generation (Sora2/Veo3) and YouTube publishing",
+  "main": "server/app.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "nodemon server/app.js",
+    "client:dev": "vite",
+    "build": "vite build",
+    "start": "node server/app.js"
+  },
+  "keywords": [
+    "sora",
+    "veo3",
+    "youtube",
+    "video",
+    "ai",
+    "saas"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.478.0",
+    "@aws-sdk/lib-storage": "^3.478.0",
+    "@aws-sdk/s3-request-presigner": "^3.918.0",
+    "agenda": "^5.0.0",
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.7.4",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.0.1",
+    "fluent-ffmpeg": "^2.1.2",
+    "googleapis": "^129.0.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.3",
+    "nodemailer": "^6.10.1",
+    "openai": "^6.7.0",
+    "stripe": "^14.10.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.16",
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.2",
+    "postcss": "^8.4.32",
+    "preact": "^10.19.3",
+    "preact-router": "^4.1.2",
+    "tailwindcss": "^3.4.0",
+    "vite": "^5.0.8",
+    "zustand": "^4.5.7"
+  }
+}
